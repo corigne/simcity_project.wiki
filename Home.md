@@ -1,7 +1,7 @@
 ___
 # SimCity  
 
-## Authored By Group 6:
+## Authored by Group 6:
  - Bridges, Trevonne
  - Chandler, Garrett
  - Jodoin, Nathan
