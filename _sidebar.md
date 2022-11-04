@@ -3,7 +3,7 @@
 #### 2. [Design](./Design)
 
 #### 3. Functionality:
- - ##### [main()](./main())  
+ - ##### ***[main()](./main())***  
      - ###### [fileIO()](./fileIO)
      - ###### [calcLocalAdjacencies()](./calcLocalAdjacencies())
      - ###### [calcRemoteAdjacencies()](./calcRemoteAdjacencies())
