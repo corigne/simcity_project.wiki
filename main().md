@@ -1,5 +1,5 @@
 #### A brief ordered non-syntactical description of how our program works at the main() function level.
-##### - NOTE: For more granular information on a specific function call's functionality, please navigate to that function's page in the sidebar.
+***NOTE: For more granular information on a specific function call's functionality, please navigate to that function's page in the sidebar.***
 
 1. The program first checks to ensure the user input a filename for the configuration file as an argument for the program. If no filename is provided, the program exits with an error and prompts the user to try again with a filename as an argument.
 
