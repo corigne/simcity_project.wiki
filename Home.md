@@ -13,7 +13,7 @@ ___
 
 ## Functionality
 
-### main()
+### [main()](./main())
 
 - #### fileio()
 - #### calcLocalAdjacencies()
