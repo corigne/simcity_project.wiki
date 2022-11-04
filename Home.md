@@ -7,22 +7,8 @@ ___
  - Jodoin, Nathan
  - Omary, Salma
 
-## Data Structures
- - ### Map struct
- - ### z_list struct  
+## Introduction
+SimCity is a program designed to simulate the population growth of a map of unknown size. According to assignment specifications, our design was required to accept the name of a configuration file as a parameter. Said configuration file is expected to contain the name of a CSV file representing the region of zones in our map.  
 
-## Functionality
-
-### [main()](./main())
-
-- #### fileio()
-- #### calcLocalAdjacencies()
-- #### calculateRemoteAdjacencies()
-- #### setPoweredState()
-- #### populate_zlist()
-- #### pop_zone_sort()
-- #### displayMap()
-- #### update_map()
-- #### updatePollution()
-- #### displayPollutedMap()
-- #### analysis()
+## Navigating This Wiki
+Please navigate this wiki using the sidebar to visit each specific page.
