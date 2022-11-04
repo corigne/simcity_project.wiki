@@ -1,8 +1,8 @@
-### 1. >[Home](./Home)
+### 1. [Home](./Home)
 
-### 2. >[Design](./Design)
+### 2. [Design](./Design)
 
-### 3. >Functionality:
+### 3. Functionality:
  - #### [main()](./main())  
      - ##### [fileio()](./fileio)
      - ##### [calcLocalAdjacencies()](./calcLocalAdjacencies())
