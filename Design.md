@@ -31,6 +31,7 @@ It is most efficient for each node to retain a list of the node's direct adjacen
 Remote adjacency lists, as with local adjacency lists, are useful for increasing the efficiency of map updates. Each industrial and commercial zone has one and two data members respectively which are adjacency lists. As defined by the program requirements, industrial nodes must have a list of every residential zone to which they are adjacent, in order by distance, from which they assign workers for growth. Commercial nodes also require this information. Additionally, they require an adjacency list of all industrial nodes from which they may receive goods. These adjacencies are calculated using the local adjacency lists and once stored never change.  
 
 ## General Design  
+#### Design choices made with data in mind:
 
 At runtime, the program will read a series of characters from a provided file. Each character will be translated into a zone object or zone descendant object, and then stored in a 2D vector. The 2D vector will be the main copy of each zone object and is stored in a Map struct, discussed above.
 
