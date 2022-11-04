@@ -1,12 +1,12 @@
 # Table of Contents  
 
-1. [Data Structures](#Data Structures) 
+1. [Data Structures](#data-structures) 
     1. Map struct  
     2. z_list struct  
     3. Local Adjacency Lists  
     4. Remote Adjacency Lists  
-2. [General Design](#General Design)  
-3. [File Structure](#File Structure)  
+2. [General Design](#general-design)  
+3. [File Structure](#file-structure)  
 
 ## Data Structures  
 
