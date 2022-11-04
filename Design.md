@@ -40,36 +40,21 @@ During the update and display loop of the simulation, the z_list members will be
 
 ## File Structure  
 
-simcity/
-- adjacencies.cpp: 
-    - adjacency calculation logic
-- analysis.cpp:  
-    - included in main, the analysis process
-- commercial.cpp: 
-    - commercial class definition
-- definitions.hpp: 
-    - main header for organizing non-functional global includes
-- display.cpp: 
-    - map display logic
-- fileIO.cpp: 
-    - file IO and initialization logic
-- industrial.cpp: 
-    - industrial zone class definition
-- listSort.cpp: 
-    - zlist sorting logic
-- main.cpp: 
-    - the main function
-- populated.cpp: 
-    - the parent class of populated zones, commercial, industrial, and residential
-- README.md: 
-    - A markdown readme files
-- README.txt: 
-    - A text file version of the MD readme
-- residential.cpp: 
-    - residential zone class definition
-- unpopZones.cpp: 
-    - unpopulated zone simple class definitions
-- updateMap.cpp: 
-    - population and pollution update logic
-- zone.cpp: 
-    - zone superclass definition
+| Filename    | Description |
+| ----------- | ----------- |
+| adjacencies.cpp | adjacency calculation logic |
+| analysis.cpp | included in main, the analysis process |
+| commercial.cpp | commercial class definition |
+| definitions.hpp | main header for organizing non-functional global includes |
+| display.cpp | map display logic |
+| fileIO.cpp | file IO and initialization logic |
+| industrial.cpp | industrial zone class definition |
+| listSort.cpp | zlist sorting logic |
+| main.cpp | the main function |
+| populated.cpp | the parent class of populated zones, commercial, industrial, and residential |
+| README.md | A markdown readme files |
+| README.txt | A text file version of the MD readme |
+| residential.cpp | residential zone class definition |
+| unpopZones.cpp | unpopulated zone simple class definitions |
+| updateMap.cpp | population and pollution update logic |
+| zone.cpp: | zone superclass definition |
