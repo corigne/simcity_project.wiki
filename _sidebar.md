@@ -4,7 +4,7 @@
 
 #### 3. Functionality:
  - ##### [main()](./main())  
-     - ###### [fileio()](./fileio)
+     - ###### [fileIO()](./fileIO)
      - ###### [calcLocalAdjacencies()](./calcLocalAdjacencies())
      - ###### [calcRemoteAdjacencies()](./calcRemoteAdjacencies())
      - ###### [setPoweredState()](./setPoweredState())
