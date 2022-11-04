@@ -12,11 +12,11 @@
 
 We have two custom datatypes, each defined in definitions.hpp, which house the two of the four main data structures we work with through the execution of the application. The other two main datatypes are data members of specific zone objects, industrial objects, and commercial objects.
 
-### 1. Map struct, contains a 2D vector of zone pointers:  
+### 1. Map struct; contains a 2D vector of zone pointers:  
 
 The map struct contains three data members. The first is a two-dimensional vector of zone pointer objects. This structure will contain the primary data for our zones from the map region. The second and third data members are integer values representing the x and y size of the 2D vector, set at runtime for ease of access in later function calls.  
 
-### 2. z_list struct. contains 3 vectors of populated pointers:  
+### 2. z_list struct; contains 3 vectors of populated pointers:  
 
 The z_list contains the workhorse data structures for the population update functions. Each populated pointer list represents one of the different types of populated zones and is sorted in accordance with the update rule deconfliction requirements so that each zone is iterated over correctly for population updates. The populated pointers will reference the same objects stored in the 2D vector of zone pointers, to save memory.  
 
