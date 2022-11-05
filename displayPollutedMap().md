@@ -1,1 +1,1 @@
-//TODO SALMA
+The displayPollutedMap has the same parameters as the previous function, displayMap. Also similarly to displayMap, this function has a temp variable of type 2D zone pointer equal to the map grid. The iteration is similar to the previous function and also contains a nested for loop. As the loops iterate through the map grid, top left to right, the pollution in that zone is output.
